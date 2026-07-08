@@ -1,0 +1,6 @@
+{
+  "name": "Professional VPS Panel",
+  "description": "A robust, fully featured, and modern VPS management panel with active real-time metrics, interactive web terminal, file explorer, database, and container tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
